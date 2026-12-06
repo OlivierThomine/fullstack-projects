@@ -29,6 +29,11 @@ The project includes several components:
 - AWS S3  
 - Hugging Face Spaces  
 
+## Live Applications
+
+- [Streamlit Dashboard](https://olivroux-dashboard-getaround.hf.space/)
+- [FastAPI – Swagger Documentation](https://olivroux-api-getaround.hf.space/docs)
+
 ## Folder Structure
 ```text
 getaround_project/
