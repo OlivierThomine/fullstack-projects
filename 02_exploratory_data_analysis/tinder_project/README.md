@@ -28,8 +28,12 @@ The main steps include:
 
 ## Folder Structure
 ```text  
-.
+tinder_project/
+│
 ├── data/           # datasets (ignored in git)
 ├── notebooks/ 
+│   └── tinder.ipynb 
+│
+├── .gitignore 
 └── README.md
 ```

@@ -15,6 +15,9 @@ notebooks/*.html
 __pycache__/
 *.pyc
 
+# MLFlow
+mlruns/
+
 # Outputs
 outputs/
 
@@ -22,3 +25,4 @@ outputs/
 Thumbs.db
 *.log
 .DS_Store
+*.html

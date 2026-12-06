@@ -30,9 +30,12 @@ The project follows a simple data pipeline:
 
 ## Folder Structure
 ```text
-.
-├── .env                 
-├── .env.example         # Copy .env.example to .env and fill in your own keys before running the notebook         
+kayak_project/
+│
+├── charts/              # Plotly interactive visualizations
+│   ├── best_hotels.html
+│   ├── cities_weather_score.html
+│   └── top_5_cities_weather_score.html     
 │
 ├── data/
 │   ├── raw/             # Raw data (API, scraping, ignored in git)
@@ -45,10 +48,6 @@ The project follows a simple data pipeline:
 │       ├── top5.csv
 │       └── weather_avg_score.csv
 │
-├── charts/              # Plotly interactive visualizations
-│   ├── best_hotels.html
-│   ├── cities_weather_score.html
-│   └── top_5_cities_weather_score.html
 │
 ├── notebooks/           # Main development notebook
 │   └── kayak.ipynb
@@ -66,5 +65,8 @@ The project follows a simple data pipeline:
 │       ├── hotel_table_01.png
 │       └── hotel_table_02.png
 │
+├── .env                 
+├── .env.example         # Copy .env.example to .env and fill in your own keys before running the notebook    
+├── .gitignore
 └── README.md             
 ```

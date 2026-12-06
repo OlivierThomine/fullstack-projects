@@ -31,9 +31,26 @@ The project includes several components:
 
 ## Folder Structure
 ```text
-.
-├── data/           # datasets (ignored in git)
+getaround_project/
+│
+├── api/
+│   ├── models/
+│   │   └── rfr_tuned.joblib
+│   ├── api.py
+│   ├── Dockerfile
+│   ├── README.md
+│   └── requirements_api.txt
+│
+├── data/                  # datasets (ignored in git)
+│
 ├── notebooks/
-├── scripts/
-└── README.md
+│   ├── getaround_project_eda.ipynb
+│   └── getaround_projet_ml.ipynb
+│
+├── .env.example
+├── .gitignore
+├── app.py                 # Streamlit
+├── Dockerfile
+├── README.md
+└── requirements_streamlit.txt
 ```

@@ -26,8 +26,11 @@ Main steps:
 
 ## Folder Structure
 ```text
-.
+att_project/
+│
 ├── data/           # datasets (ignored in git)
 ├── notebooks/
+│   └── att.ipynb 
+├── .gitignore
 └── README.md
 ```

@@ -25,8 +25,12 @@ The project follows a typical machine learning workflow:
 
 ## Folder Structure
 ```text
-.
+walmart_sales_project/
+│
 ├── data/               # datasets (ignored in git)
 ├── notebooks/
+│   └── walmart.ipynb 
+│
+├── .gitignore
 └── README.md
 ```

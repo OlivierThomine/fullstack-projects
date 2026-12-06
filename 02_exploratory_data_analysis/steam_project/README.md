@@ -31,9 +31,10 @@ The dataset was processed using PySpark within a Databricks environment to handl
 steam_project/
 │
 ├── notebooks/
-│   ├── steam.html     # version lisible + visualisations
-│   └── steam.ipynb    # version réexécutable
+│   ├── steam.html     # readable version with visualizations
+│   └── steam.ipynb    # executable notebook
 │
+├── .gitignore
 └── README.md
 ```
 

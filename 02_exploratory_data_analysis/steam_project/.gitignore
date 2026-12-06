@@ -19,3 +19,4 @@ outputs/
 Thumbs.db
 *.log
 .DS_Store
+# *.html

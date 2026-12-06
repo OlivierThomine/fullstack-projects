@@ -20,3 +20,4 @@ outputs/
 Thumbs.db
 *.log
 .DS_Store
+notebooks/*.html

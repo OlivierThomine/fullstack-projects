@@ -16,8 +16,16 @@ This project simulates a machine learning competition similar to those hosted on
 
 ## Folder Structure
 ```text
-.
+conversion_rate_project/
+│
 ├── data/               # datasets (ignored in git)
 ├── notebooks/
+│   ├── 1.0_conversion_rate_challenge_train_eda.ipynb    
+│   ├── 1.1_conversion_rate_challenge_log_reg.ipynb
+│   └── 1.2_conversion_rate_challenge_log_reg_improvement.ipynb
+│
+├── result/             # results (ignored in git)
+│
+├── .gitignore
 └── README.md
 ```

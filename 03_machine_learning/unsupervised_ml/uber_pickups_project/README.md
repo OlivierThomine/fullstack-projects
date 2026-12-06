@@ -26,8 +26,12 @@ Main steps:
 
 ## Folder Structure
 ```text
-.
+uber_project/
+│
 ├── data/           # datasets (ignored in git)
 ├── notebooks/
+│   └── uber.ipynb 
+│
+├── .gitignore
 └── README.md
 ```

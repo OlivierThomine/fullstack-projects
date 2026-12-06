@@ -25,3 +25,4 @@ result/*.csv
 Thumbs.db
 *.log
 .DS_Store
+*.html

@@ -3,7 +3,7 @@
 !.env.example
 
 # Data files
-data/ 
+data/
 
 # Notebook checkpoints
 .ipynb_checkpoints/
@@ -19,3 +19,4 @@ outputs/
 Thumbs.db
 *.log
 .DS_Store
+*.html
