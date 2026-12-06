@@ -38,6 +38,7 @@ steam_project/
 └── README.md
 ```
 
-## How to Use
-- Open Steam.html to view the full analysis and all charts
-- Import Steam.ipynb into Databricks to rerun or extend the analysis
+## Databricks Notebook
+Explore the full analysis, including PySpark code, data transformations and visualizations:
+
+- [View the Databricks notebook](https://olivierthomine.github.io/fullstack-projects/02_exploratory_data_analysis/steam_project/notebooks/steam.html)
